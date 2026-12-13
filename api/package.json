@@ -16,7 +16,7 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
-    "@elastic/elasticsearch": "^9.5.1",
+    "@elastic/elasticsearch": "^9.6.1",
     "fastify": "^5.12.7",
     "ioredis": "^5.11.1",
     "mysql2": "^3.24.6",
